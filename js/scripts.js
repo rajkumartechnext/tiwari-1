@@ -383,3 +383,21 @@
 	return false;
 
 	});
+
+(function () {
+    var loader = document.querySelector(".site-preloader");
+    if (!loader) {
+        return;
+    }
+
+    function hideLoader() {
+        document.documentElement.classList.remove("site-is-loading");
+        loader.setAttribute("aria-hidden", "true");
+    }
+
+    if (document.readyState === "complete") {
+        hideLoader();
+    } else {
+        window.addEventListener("load", hideLoader, { once: true });
+    }
+})();

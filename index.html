@@ -9,6 +9,12 @@
       <meta name="description" content="The official website of Jitendra Tiwari, MLA for Pandaveswar, West Bengal. Read about his public service, priorities, constituency updates and media.">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta name="theme-color" content="#E2A20B">
+      <script>
+         document.documentElement.classList.add('site-is-loading');
+         window.setTimeout(function () {
+            document.documentElement.classList.remove('site-is-loading');
+         }, 10000);
+      </script>
       <!-- Favicon -->
       <link rel="shortcut icon" type="image/x-icon" href="images/fevicon.png">
       <!-- CSS
@@ -39,6 +45,14 @@
       <link rel="stylesheet" href="css/style.css">
    </head>
    <body class="page-home-modern">
+
+      <div class="site-preloader" role="status" aria-label="Loading website">
+         <div class="site-preloader-content">
+            <div class="site-preloader-mark" aria-hidden="true">JT</div>
+            <p class="site-preloader-name">Jitendra Tiwari</p>
+         </div>
+      </div>
+
       <!-- page wrapper -->
       <div class="page-wrapper">
          <!-- Header Main Area -->
