@@ -1080,7 +1080,7 @@ div#clock span:first-child {
 }
 
 .pbmit-featured-wrapper img {
-    height: 220px;
+    height: 280px;
     object-fit: cover;
 }
 
@@ -1346,10 +1346,10 @@ div#clock span:first-child {
 }
 
 .pbmit-portfolio-style-1 .pbminfotech-box-content .pbmit-portfolio-title {
-    font-size: 24px;
+    font-size: 20px;
     margin-bottom: 0;
-    margin-top: -5px;
     color: #fff;
+    line-height: 1.5;
 }
 
 .pbmit-portfolio-style-1:hover .pbmit-port-cat:before {
@@ -1435,6 +1435,19 @@ div#clock span:first-child {
 .pbmit-portfolio-style-1:hover .pbminfotech-overlay {
     opacity: 1;
     visibility: visible;
+}
+
+.gallery-page .pbmit-portfolio-style-1 .pbminfotech-post-content {
+    aspect-ratio: 4 / 3;
+}
+
+.gallery-page .pbmit-portfolio-style-1 .pbmit-featured-wrapper,
+.gallery-page .pbmit-portfolio-style-1 .pbmit-featured-wrapper img {
+    height: 100%;
+}
+
+.gallery-page .pbmit-portfolio-style-1 .pbmit-featured-wrapper img {
+    object-fit: cover;
 }
 
 /*----------------------------------------*/
@@ -1580,7 +1593,7 @@ article.pbmit-blog-style-2 {
 
 .pbmit-meta-line,
 .pbmit-meta-line a {
-    font-size: 12px;
+    font-size: 15px;
     line-height: normal;
     -webkit-transition: all .25s ease-in-out;
     transition: all .25s ease-in-out;
@@ -2289,7 +2302,7 @@ blockquote.wp-block-quote.is-style-large {
 .pbmit-header-button a {
     display: inline-block;
     position: relative;
-    padding: 15px 40px 15px 30px;
+    padding: 10px 34px;
     height: 100%;
     color: #fff;
     font-size: 14px;
@@ -2340,21 +2353,15 @@ blockquote.wp-block-quote.is-style-large {
 
 
 .site-title span {
-    font-size: 45px;
+    font-size: 46px;
     position: absolute;
     color: #f2a606ad;
     z-index: -1;
-    top: 22px;
-    left: -8px;
+    top: 0px;
+    left: -44px;
     font-weight: 700;
 }
 
-.header-style-2 .site-title {
-    padding-top: 36px;
-    font-size: 27px;
-    position: relative;
-    z-index: 2;
-}
 
 .header-style-2 .pbmit-header-top-area {
     background-color: var(--pbmit-global-color);
@@ -2612,6 +2619,8 @@ footer .site-footer,
 .site-footer .pbmit-contact-widget {
     display: flex;
     margin-bottom: 10px;
+    align-items: center;
+    gap: 10px;
 }
 
 .site-footer .pbmit-contact-widget i {
@@ -2620,7 +2629,7 @@ footer .site-footer,
 
 .site-footer .pbmit-contact-widget-line {
     padding-left: 5px;
-    margin-bottom: 5px;
+    margin-bottom: 0;
     position: relative;
 }
 
@@ -2694,7 +2703,7 @@ footer .site-footer,
     display: inline-block;
     text-align: center;
     color: #dddddd !important;
-    font-size: 15px;
+    font-size: 20px;
     width: 40px;
     height: 40px;
     line-height: 40px;
@@ -2710,10 +2719,10 @@ footer .site-footer,
 /*----------------------------------------*/
 .pbmit-title-bar-wrapper {
     background-color: #f6f6f6;
-    background-image: url(../images/bg/titlebarbg.jpg);
+    background-image: url(../images/about-banner.png);
     background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
+    background-position: bottom;
+    background-size: contain;
     background-attachment: scroll;
 }
 
@@ -2737,31 +2746,25 @@ footer .site-footer,
 }
 
 .pbmit-title-bar-content .pbmit-tbar-title {
-    margin-bottom: 5px;
+    margin-bottom: 22px;
     font-weight: 700;
-    font-size: 48px;
+    font-size: 40px;
     line-height: 58px;
     letter-spacing: 0;
     text-transform: capitalize;
     font-style: normal;
-    color: #fff;
+    color: #14243b;
 }
 
-.pbmit-title-bar-wrapper .pbmit-title-bar-content .pbmit-breadcrumb-inner {
-    display: inline-block;
-    border-radius: 5px;
-    padding: 5px 15px;
-    background-color: var(--pbmit-secondary-color);
-}
 
 .pbmit-breadcrumb,
 .pbmit-breadcrumb a {
     font-family: var(--pbmit-body-typography-font-family);
-    font-weight: 400;
-    font-size: 12px;
+    font-weight: 500;
+    font-size: 15px;
     line-height: 22px;
     letter-spacing: 0;
-    color: #fff;
+    color: #14243b;
     text-transform: uppercase;
     font-style: normal;
 }
@@ -3259,7 +3262,7 @@ body .nav-tabs {
 /** Style 1 **/
 .pbmit-static-box-style-1 .pbmit-contentbox {
     position: relative;
-    padding: 100px;
+    padding: 140px 75px;
     background-color: var(--pbmit-secondary-color);
 }
 
@@ -3290,14 +3293,15 @@ body .nav-tabs {
 
 .pbmit-static-box-style-1 .pbminfotech-box-number h4 {
     display: inline-block;
-    background: #fff;
-    height: 145px;
-    width: 145px;
+    background: rgb(255, 255, 255);
+    height: 130px;
+    width: 130px;
     border-radius: 50%;
     text-align: center;
-    line-height: 145px;
-    font-size: 36px;
+    line-height: 112px;
+    font-size: 30px;
     color: var(--pbmit-global-color);
+    border: 8px solid #14243b;
 }
 
 .pbmit-element-static-box-style-1.pbminfotech-element-viewtype-carousel .owl-carousel button.owl-dot.active {

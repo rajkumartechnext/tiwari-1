@@ -183,7 +183,7 @@ body {
     }
 
     .home2-about-us-img-right img:first-child {
-        display: none;
+        top: 60px;
     }
 
     .home2-about-us-img-right {
@@ -741,6 +741,12 @@ body {
         display: block;
     }
 
+    .pbmit-imgbox-wrapper img {
+        height: 300px;
+    }
+
+
+
     .pbmit-static-box-style-1 .pbmit-contentbox {
         padding: 60px 30px 50px;
     }
@@ -866,7 +872,7 @@ body {
 
     /*=== Homepage 03 ===*/
     .home-3-about-section-right {
-        padding: 50px 0px;
+        padding: 10px !important;
     }
 
     .home-3-Emergency-inbox-2 {
@@ -925,6 +931,7 @@ body {
         margin-bottom: 50px;
     }
 
+
     /*=== pbmit-ourhistory ===*/
     .pbmit-ourhistory-type2 .pbmit-ourhistory-right .content:before {
         display: none;
@@ -972,8 +979,8 @@ body {
     }
 
     .contact-form {
-        margin: 30px 0px 0px 0px;
-        padding: 50px 25px 25px 25px;
+        margin: 30px 0px 0px 0px !important;
+        padding: 50px 25px 25px 25px !important;
     }
 
     .contact-section .faq-section-bg {
@@ -999,6 +1006,12 @@ body {
 
     .pbmit-heading-subheading.text-left-space {
         margin-right: 0;
+    }
+
+    .contact-section-left {
+        border-radius: 5px !important;
+        margin: 0 !important;
+        padding: 30px !important;
     }
 }
 
@@ -1127,6 +1140,11 @@ body {
     .blog-left-col {
         padding-bottom: 60px;
     }
+
+    .page-home-modern .home-modern-priorities-heading .pbmit-heading-desc {
+        margin-top: 24px !important;
+    }
+
 }
 
 @media (max-width: 500px) {
@@ -1213,9 +1231,6 @@ body {
         width: 100%;
     }
 
-    .home2-about-us-img-right img:first-child {
-        left: 210px;
-    }
 
 }
 

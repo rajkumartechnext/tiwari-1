@@ -1,3 +1,10 @@
+(function () {
+    document.documentElement.classList.add("site-is-loading");
+    window.setTimeout(function () {
+        document.documentElement.classList.remove("site-is-loading");
+    }, 10000);
+})();
+
 (function ($) {
     "use strict";
  
