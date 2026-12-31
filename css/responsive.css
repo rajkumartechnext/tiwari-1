@@ -942,7 +942,7 @@ body {
     }
 
     .pbmit-timeline .pbmit-timeline-inner:nth-child(odd) .pbmit-ourhistory-type2 .pbmit-ourhistory-right {
-        padding-right: 0;
+        padding-right: 0 !important;
     }
 
     /*=== blog Details ===*/
